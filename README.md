@@ -43,19 +43,21 @@ Tribe creates, starts and looks after ARK: Survival Evolved servers. Pick a map,
 
 **Windows 10 / 11**
 
-1. Download `Tribe-1.0.0-Setup.exe` from the [releases page](https://github.com/xSpartan155x/tribe-server-manager/releases/latest).
+1. Download `Tribe-1.0.1-Setup.exe` from the [releases page](https://github.com/xSpartan155x/tribe-server-manager/releases/latest).
 2. Open it. The installer is not signed, so Windows may show a warning: check that the SHA-256 fingerprint matches the one in the release, then choose **More info** and **Run anyway**.
 3. The guide creates the server and downloads everything from official sources.
 
 **Linux** (x86_64, systemd)
 
 ```
-tar -xzf tribe-1.0.0-linux.tar.gz
-cd tribe-1.0.0-linux
+tar -xzf tribe-1.0.1-linux.tar.gz
+cd tribe-1.0.1-linux
 sudo ./install.sh
 ```
 
 At the end you get the panel address and a code to create the first administrator.
+
+**Updates**: on Windows the program tells you when a new version is out and installs it when you press the button, saving the worlds first. On Linux it shows the command to copy. A required update, for example for security, is needed to keep using it. If you have 1.0.0, download 1.0.1 by hand, just once.
 
 The server needs about 24 GB of free disk space and 8 GB of RAM.
 
@@ -72,11 +74,11 @@ More servers use different ports, chosen automatically: find them in Connections
 
 ## Data and privacy
 
-Tribe sends no data to its developer. Servers, settings and backups stay on your computer, passwords and tokens are encrypted. Uninstalling does not delete servers and backups. [Privacy and legal notes](https://xspartan155x.github.io/tribe-server-manager/en/privacy.html)
+Tribe sends no data to its developer. It only asks GitHub whether there is a new version. Servers, settings and backups stay on your computer, passwords and tokens are encrypted. Uninstalling does not delete servers and backups. [Privacy and legal notes](https://xspartan155x.github.io/tribe-server-manager/en/privacy.html)
 
 ## Support it
 
-Donations are optional and unlock nothing. [Buy me a coffee on Ko-fi](https://ko-fi.com/xspartan155x)
+Donations are optional. [Buy me a coffee on Ko-fi](https://ko-fi.com/xspartan155x)
 
 ## Licence
 
